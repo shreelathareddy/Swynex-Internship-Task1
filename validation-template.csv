@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records and 3 unique assets,24 records and 3 unique assets,PASS,Evidence/validation-output.txt
+T02,Empty input,Empty input detected,Empty input detected,PASS,Evidence/validation-output.txt
+T03,Constraint violation,Invalid severity detected,Invalid severity detected,PASS,Evidence/validation-output.txt

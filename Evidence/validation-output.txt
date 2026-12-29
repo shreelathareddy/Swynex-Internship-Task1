@@ -1,0 +1,3 @@
+TEST 1: PASS: 24 records validated
+TEST 2: PASS: Empty input detected
+TEST 3: PASS: Invalid severity detected
